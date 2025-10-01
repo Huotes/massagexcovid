@@ -1,0 +1,48 @@
+[gd_scene load_steps=5 format=3 uid="uid://b8h8xr2tq7mgd"]
+
+[ext_resource type="PackedScene" uid="uid://bjacpox5qunje" path="res://scenes/massagist.tscn" id="1_0wfyh"]
+[ext_resource type="Script" uid="uid://dogkayc4gr373" path="res://scripts/game.gd" id="1_sugp2"]
+[ext_resource type="PackedScene" uid="uid://ekta54yrt66r" path="res://scenes/shield.tscn" id="2_sugp2"]
+[ext_resource type="PackedScene" uid="uid://cnaod1f3y65kg" path="res://scenes/corona_generator.tscn" id="4_jyhfs"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_sugp2")
+metadata/_edit_horizontal_guides_ = [249.0, 351.0, 300.0]
+metadata/_edit_vertical_guides_ = [349.0, 451.0, 400.0]
+
+[node name="massagist" parent="." instance=ExtResource("1_0wfyh")]
+position = Vector2(400, 300)
+
+[node name="shield" parent="." instance=ExtResource("2_sugp2")]
+position = Vector2(400, 300)
+
+[node name="corona_generator_left" parent="." instance=ExtResource("4_jyhfs")]
+position = "left"
+position = "left"
+
+[node name="corona_generator_up" parent="." instance=ExtResource("4_jyhfs")]
+position = "up"
+position = "up"
+
+[node name="corona_generator_right" parent="." instance=ExtResource("4_jyhfs")]
+position = "right"
+position = "right"
+
+[node name="corona_generator_down" parent="." instance=ExtResource("4_jyhfs")]
+position = "down"
+position = "down"
+
+[node name="score" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "PONTOS:"
+
+[node name="time_label" type="Label" parent="."]
+offset_left = 676.0
+offset_right = 736.0
+offset_bottom = 23.0
+text = "TEMPO:"
+
+[node name="Timer" type="Timer" parent="."]
+
+[node name="spawn_timer" type="Timer" parent="."]

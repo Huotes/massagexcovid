@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cnaod1f3y65kg"]
+
+[ext_resource type="Script" uid="uid://dnyv5dm82tar4" path="res://scripts/corona_generator.gd" id="1_fviyt"]
+
+[node name="corona_generator" type="Node2D"]
+script = ExtResource("1_fviyt")
