@@ -1,0 +1,102 @@
+[gd_scene load_steps=2 format=3 uid="uid://dk5i4yqewdw3j"]
+
+[ext_resource type="Texture2D" uid="uid://cdwd4828reouw" path="res://arrow.png" id="1_ahhtf"]
+
+[node name="HUD" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_horizontal_guides_ = [493.0, 574.0]
+
+[node name="up_button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 19.0
+offset_top = 493.0
+offset_right = 104.0
+offset_bottom = 574.0
+flat = true
+
+[node name="bgcolor" type="ColorRect" parent="up_button"]
+layout_mode = 0
+offset_right = 85.0
+offset_bottom = 81.0
+
+[node name="texture" type="Sprite2D" parent="up_button"]
+position = Vector2(42, 42)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_ahhtf")
+
+[node name="down_button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 137.0
+offset_top = 493.0
+offset_right = 222.0
+offset_bottom = 574.0
+flat = true
+
+[node name="bgcolor" type="ColorRect" parent="down_button"]
+layout_mode = 0
+offset_right = 85.0
+offset_bottom = 81.0
+
+[node name="texture" type="Sprite2D" parent="down_button"]
+position = Vector2(42, 42)
+rotation = 3.1415927
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_ahhtf")
+
+[node name="left_button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 579.0
+offset_top = 493.0
+offset_right = 664.0
+offset_bottom = 574.0
+flat = true
+
+[node name="bgcolor" type="ColorRect" parent="left_button"]
+layout_mode = 0
+offset_right = 85.0
+offset_bottom = 81.0
+
+[node name="texture" type="Sprite2D" parent="left_button"]
+position = Vector2(42, 42)
+rotation = -1.5707964
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_ahhtf")
+
+[node name="right_button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 695.0
+offset_top = 493.0
+offset_right = 780.0
+offset_bottom = 574.0
+flat = true
+
+[node name="bgcolor" type="ColorRect" parent="right_button"]
+layout_mode = 0
+offset_right = 85.0
+offset_bottom = 81.0
+
+[node name="texture" type="Sprite2D" parent="right_button"]
+position = Vector2(42, 42)
+rotation = 1.5707964
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_ahhtf")
+
+[node name="audio_mode_button" type="CheckButton" parent="."]
+layout_mode = 0
+offset_left = 717.0
+offset_top = 102.0
+offset_right = 761.0
+offset_bottom = 126.0
+
+[node name="audio_mode_label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 685.0
+offset_top = 80.0
+offset_right = 797.0
+offset_bottom = 103.0
+text = "MODO AUDIO"
